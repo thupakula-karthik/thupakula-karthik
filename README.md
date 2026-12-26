@@ -8,7 +8,6 @@
 
 \<p align="center">   \<a href="[https://www.linkedin.com/in/karthikkucet/](https://www.linkedin.com/in/karthikkucet/)">LinkedIn\</a> •   \<a href="[https://thupakulakarthik.netlify.app/](https://thupakulakarthik.netlify.app/)">Portfolio\</a> •   \<a href="[https://github.com/thupakula-karthik](https://github.com/thupakula-karthik)">GitHub\</a> \</p>
 
----
 
 ## 👨‍💻 About Me
 
