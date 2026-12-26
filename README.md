@@ -1,82 +1,132 @@
-<p align="center">
-  <img src="github-banner.png" width="100%" alt="Thupakula Karthik GitHub Banner">
-</p>
+&#x20;\<p align="center">
+&#x20; \<img src="github-banner.png" width="100%" alt="Thupakula Karthik GitHub Banner">
+\</p>
 
-# 👋 Hi, I'm Karthik!
+\<h1 align="center">Hi, I'm Thupakula Karthik 👋\</h1>
 
-### Electronics & Communication Engineering Student | IoT & Embedded Systems Enthusiast
+\<h3 align="center">B.Tech ECE Student | IoT & Embedded Systems | Technology Enthusiast\</h3>
 
-I'm a final-year B.Tech ECE student at Kakatiya University (2023–2027), passionate about developing practical technology solutions through software, IoT, and embedded systems.
+\<p align="center">   \<a href="[https://www.linkedin.com/in/karthikkucet/](https://www.linkedin.com/in/karthikkucet/)">LinkedIn\</a> •   \<a href="[https://thupakulakarthik.netlify.app/](https://thupakulakarthik.netlify.app/)">Portfolio\</a> •   \<a href="[https://github.com/thupakula-karthik](https://github.com/thupakula-karthik)">GitHub\</a> \</p>
 
-I enjoy transforming ideas into working projects and continuously learning new technologies.
+---
+
+## 👨‍💻 About Me
+
+I'm a final-year B.Tech Electronics and Communication Engineering student at Kakatiya University (2023–2027), with a CGPA of **8.22**.
+
+I'm interested in building practical technology solutions by combining electronics, embedded systems, IoT, AI, and software development.
+
+- 🎓 B.Tech ECE | Kakatiya University
+- 🌱 Exploring IoT, Embedded Systems, and AI applications
+- 🔧 Interested in ESP32, Arduino, EV technology, and VLSI
+- 💡 Learning by building practical projects
+- 🚀 Focused on continuous learning and engineering innovation
 
 ---
 
 ## 🚀 Featured Projects
 
 ### 🌾 AgriMitra – Smart Agriculture Platform
-An agriculture platform designed to help farmers access useful digital services.
 
-- AI-powered crop disease diagnosis
+An agriculture platform designed around the needs of Telangana farmers.
+
+- AI-powered crop disease suggestions
 - Weather updates and forecasts
 - Mandi market prices
 - AgriConnect farmer community
+- Diagnosis history and farmer dashboard
 
-🔗 [GitHub Repository](https://github.com/thupakula-karthik/AgriMitra)
+[View Repository](https://github.com/thupakula-karthik/AgriMitra)
 
 ### 🚌 Telangana Bus Tracker
-A public transport platform focused on Telangana.
 
-- Live bus tracking
-- Journey planning
+A Telangana-focused public transportation tracking and journey-planning platform.
+
+- Live bus information
 - Route and stop discovery
-- Bus information
+- Nearby bus and stop search
+- Journey planning
 
-🔗 [GitHub Repository](https://github.com/thupakula-karthik/telangana-bus-tracker)
+[View Repository](https://github.com/thupakula-karthik/telangana-bus-tracker)
 
 ### ⚡ Smart Meter
-A smart energy monitoring project.
 
-🔗 [GitHub Repository](https://github.com/thupakula-karthik/Smart-Meter)
+An IoT-based energy monitoring and control project using ESP32 and energy measurement hardware.
 
-### 🎓 Student Attendance Using Facial Recognition
-A project exploring automated attendance through facial recognition.
+[View Repository](https://github.com/thupakula-karthik/Smart-Meter)
 
-🔗 [GitHub Repository](https://github.com/thupakula-karthik/student-attendance-facial-recognition)
+### 🎓 Student Attendance & Risk Analysis
+
+A facial-recognition-based attendance and student monitoring project.
+
+[View Repository](https://github.com/thupakula-karthik/student-attendance-facial-recognition)
+
+### 🌱 Smart Agri System
+
+An agriculture monitoring project combining environmental data, sensor telemetry, and irrigation control.
+
+[View Repository](https://github.com/thupakula-karthik/smart-agri-system)
 
 ---
 
-## 🛠️ Technical Interests
+## 🛠️ Technologies & Tools
 
-- **Programming:** C, Python, JavaScript, TypeScript
-- **Web Development:** HTML, CSS, React, Next.js
-- **Backend:** FastAPI
-- **Database:** Supabase
-- **IoT & Embedded Systems:** ESP32, Arduino
-- **Areas of Interest:** Embedded Systems, IoT, EV Technology, VLSI
+**Programming and Web Development**
+
+- C, Python, JavaScript, TypeScript
+- HTML, CSS, React, Next.js
+- FastAPI
+
+**IoT & Embedded Systems**
+
+- ESP32
+- Arduino
+- Sensor interfacing
+- IoT-based monitoring
+
+**Database & Platforms**
+
+- Supabase
+- SQLite
+- Git and GitHub
+
+*Continuously learning and improving through hands-on projects.*
+
+---
+
+## 🎯 Areas of Interest
+
+- Internet of Things (IoT)
+- Embedded Systems
+- EV and Battery Management Systems
+- VLSI Technology
+- Smart Agriculture
+- Applied AI
 
 ---
 
 ## 🎓 Education
 
-**B.Tech – Electronics & Communication Engineering**
+**Bachelor of Technology – Electronics & Communication Engineering**
 
 Kakatiya University | 2023–2027
 
-**CGPA: 8.22**
+**CGPA: 8.22 / 10**
 
 ---
 
 ## 🌐 Connect With Me
 
-- 💼 [LinkedIn](https://www.linkedin.com/in/karthikkucet/)
-- 🌍 [Portfolio Website](https://thupakulakarthik.netlify.app/)
-- 🐙 [GitHub](https://github.com/thupakula-karthik)
+- 💼 LinkedIn: [https://www.linkedin.com/in/karthikkucet/](https://www.linkedin.com/in/karthikkucet/)
+- 🌍 Portfolio: [https://thupakulakarthik.netlify.app/](https://thupakulakarthik.netlify.app/)
+- 🐙 GitHub: [https://github.com/thupakula-karthik](https://github.com/thupakula-karthik)
 
 ---
 
-### 💡 My Philosophy
+\<p align="center">
+&#x20; \<i>"Learn the fundamentals. Build real projects. Innovate for the future."\</i>
+\</p>
 
-*Learn the fundamentals. Build real projects. Improve continuously.*
-
-⭐ Thanks for visiting my profile!
+\<p align="center">
+&#x20; ⭐ Thanks for visiting my GitHub profile!
+\</p>
