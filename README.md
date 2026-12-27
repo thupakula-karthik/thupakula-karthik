@@ -38,19 +38,21 @@ I enjoy exploring how electronics, embedded systems, software and connected tech
 
 ## 🚀 Project Highlights
 
-I work on projects that connect engineering concepts with practical applications.
+I work on projects that connect engineering concepts with practical applications. **Explore the documentation for project objectives, features, technologies, architecture concepts and engineering learnings:**
+
+<p align="center"><a href="./PROJECTS.md"><img src="https://img.shields.io/badge/Explore-Engineering%20Project%20Documentation-0891b2?style=for-the-badge&logo=github&logoColor=white" alt="Explore engineering project documentation"></a></p>
 
 ### 🌾 AgriMitra — Smart Agriculture Platform
 A platform designed around the needs of Telangana farmers, bringing crop-disease suggestions, weather updates, mandi prices and a farmer community into one place.
 
 **Focus:** Next.js, React, TypeScript, FastAPI, Supabase and AI integration  
-[Repository](https://github.com/thupakula-karthik/AgriMitra) · [Live Portfolio](https://thupakulakarthik.netlify.app/)
+Documentation: [AgriMitra](./PROJECTS.md#1-agrimitra--smart-agriculture-platform)
 
 ### 🚌 Telangana Bus Tracker
 A Telangana-focused transport project for exploring bus routes, stops, nearby services and journey options using transport data.
 
 **Focus:** Next.js, TypeScript, Tailwind CSS, GTFS and route-planning logic  
-[Repository](https://github.com/thupakula-karthik/telangana-bus-tracker-v2)
+Documentation: [Telangana Bus Tracker](./PROJECTS.md#2-telangana-bus-tracker)
 
 ### 🚘 DriveGuard — Vehicle Safety & Telemetry
 An ESP32-based vehicle safety concept with a connected dashboard for monitoring vehicle-related telemetry.
@@ -66,19 +68,19 @@ An embedded project combining GPS and cellular communication for location-aware 
 An IoT-based energy monitoring project using an ESP32 and energy measurement hardware.
 
 **Focus:** ESP32, PZEM-004T, embedded programming and monitoring dashboard  
-[Repository](https://github.com/thupakula-karthik/Smart-Meter)
+Documentation: [Smart Meter](./PROJECTS.md#5-smart-meter)
 
 ### 🌱 Smart Agriculture System
 An agriculture monitoring and automation project combining sensor-based monitoring, irrigation control and solar power.
 
 **Focus:** IoT, sensors, automation and solar-powered operation  
-[Repository](https://github.com/thupakula-karthik/smart-agri-system)
+Documentation: [Smart Agriculture System](./PROJECTS.md#6-smart-agriculture-system)
 
 ### 🎓 Student Attendance & Risk Analysis
 A facial-recognition-based attendance and student monitoring project, with analysis features to support identifying attendance-related risk patterns.
 
 **Focus:** Python, Flask, PostgreSQL and computer vision  
-[Repository](https://github.com/thupakula-karthik/student-attendance-facial-recognition)
+Documentation: [Student Attendance & Risk Analysis](./PROJECTS.md#7-student-attendance-and-risk-analysis)
 
 ---
 
