@@ -46,7 +46,7 @@ I work on projects that connect engineering concepts with practical applications
 A platform designed around the needs of Telangana farmers, bringing crop-disease suggestions, weather updates, mandi prices and a farmer community into one place.
 
 **Focus:** Next.js, React, TypeScript, FastAPI, Supabase and AI integration  
-Documentation: [AgriMitra](./PROJECTS.md#1-agrimitra--smart-agriculture-platform)
+Documentation: [AgriMitra overview](./PROJECTS.md#1-agrimitra--smart-agriculture-platform) · [Visual case study](./projects/agrimitra/README.md)
 
 ### 🚌 Telangana Bus Tracker
 A Telangana-focused transport project for exploring bus routes, stops, nearby services and journey options using transport data.
