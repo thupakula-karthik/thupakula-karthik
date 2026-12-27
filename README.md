@@ -123,8 +123,8 @@ NIT Warangal — Centre of Excellence for Digital Manufacturing and Automation (
 ## 📊 GitHub Activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=thupakula-karthik&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thupakula-karthik&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages">
+  <img height="165" src="./profile/stats.svg" alt="GitHub statistics">
+  <img height="165" src="./profile/top-langs.svg" alt="Most used languages">
 </p>
 
 <p align="center">
