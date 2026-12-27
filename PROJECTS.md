@@ -6,7 +6,7 @@
 
 | Project | Domain | Main focus |
 |---|---|---|
-| [AgriMitra](#1-agrimitra--smart-agriculture-platform) | Agriculture / Web / AI | Farmer-focused digital services |
+| [AgriMitra](./projects/agrimitra/README.md) | Agriculture / Web / AI | [Visual project case study](./projects/agrimitra/README.md) · Farmer-focused digital services |
 | [Telangana Bus Tracker](#2-telangana-bus-tracker) | Transport / Data / Web | Route, stop and journey exploration |
 | [DriveGuard](#3-driveguard--vehicle-safety-and-telemetry) | Embedded / Automotive IoT | Vehicle safety and telemetry |
 | [Smart Network Navigator](#4-smart-network-navigator) | Embedded / GPS / Cellular | Location-aware connectivity |
@@ -18,7 +18,7 @@
 
 ## 1. AgriMitra — Smart Agriculture Platform
 
-**Project idea:** A farmer-focused platform designed around the needs of Telangana farmers.
+**Project idea:** A farmer-focused platform designed around the needs of Telangana farmers.  \n**Visual case study:** [Open the AgriMitra project README](./projects/agrimitra/README.md) for architecture diagrams, user workflows and a structured feature overview.
 
 **Problem being addressed:** Farmers may need to consult multiple sources for crop-health guidance, weather information, market prices and peer support. AgriMitra brings these services together in one accessible platform.
 
