@@ -1,162 +1,146 @@
- <p align="center">
-  <img src="./github-banner.png" width="100%" alt="Thupakula Karthik GitHub Banner">
+<p align="center">
+  <img src="./github-banner.png" width="100%" alt="Thupakula Karthik — GitHub banner">
 </p>
 
 <h1 align="center">Hi, I'm Thupakula Karthik 👋</h1>
 
-<h3 align="center">B.Tech ECE Student | Software Development | IoT & Embedded Systems</h3>
+<h3 align="center">ECE Student | Embedded Systems & IoT | Building Connected Engineering Projects</h3>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/karthikkucet/">LinkedIn</a> •
-  <a href="https://thupakulakarthik.netlify.app/">Portfolio</a> •
-  <a href="https://github.com/thupakula-karthik">GitHub</a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=22D3EE&center=true&vCenter=true&width=850&lines=Exploring+Embedded+Systems+and+IoT;Building+with+ESP32+and+Microcontrollers;Connecting+Hardware%2C+Software+and+Real-World+Problems;Learning+by+Building+Practical+Projects" alt="Typing introduction">
+</p>
+
+<p align="center">
+  <a href="https://thupakulakarthik.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/karthikkucet/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:karthik.kucet@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=thupakula-karthik&label=PROFILE%20VIEWS&color=0891b2&style=flat-square" alt="Profile views">
+  <img src="https://img.shields.io/github/followers/thupakula-karthik?label=Followers&style=flat-square&color=0891b2" alt="GitHub followers">
 </p>
 
 ---
 
 ## 👨‍💻 About Me
 
-I'm a final-year B.Tech Electronics and Communication Engineering student at Kakatiya University (2023–2027), with a CGPA of **8.22/10**.
+I'm a final-year **B.Tech Electronics and Communication Engineering** student at **KU College of Engineering & Technology, Kakatiya University** (2023–2027), with a CGPA of **8.22/10**.
 
-I'm interested in both software development and electronics, with a focus on building practical solutions using programming, web technologies, IoT, and embedded systems.
+I enjoy exploring how electronics, embedded systems, software and connected technologies work together. My approach is to learn the fundamentals, experiment with hardware and software, and build practical projects that address real-world needs.
 
-- 🎓 B.Tech Electronics & Communication Engineering
-- 💻 Interested in Software Development and Full-Stack Development
-- 🔌 Exploring IoT and Embedded Systems
-- 🤖 Interested in AI-powered applications and automation
-- 🚀 Passionate about learning technologies and building real-world projects
+- 🎓 Electronics and Communication Engineering student
+- 🔌 Interested in Embedded Systems, IoT and electronics
+- 🧩 Exploring ESP32, Arduino, sensors and connected devices
+- 🌱 Building projects across smart agriculture, transport and monitoring
+- 🏫 Completed IoT & Embedded Hardware training at NIT Warangal
+- 🤝 Open to learning, engineering collaboration and suitable entry-level opportunities
 
----
+## 🚀 Project Highlights
 
-## 🚀 Featured Projects
+I work on projects that connect engineering concepts with practical applications.
 
-### 🌾 AgriMitra – Smart Agriculture Platform
+### 🌾 AgriMitra — Smart Agriculture Platform
+A platform designed around the needs of Telangana farmers, bringing crop-disease suggestions, weather updates, mandi prices and a farmer community into one place.
 
-A web-based agriculture platform designed around the needs of Telangana farmers.
-
-- AI-powered crop disease suggestions
-- Weather updates and forecasts
-- Mandi market prices
-- AgriConnect farmer community
-- Diagnosis history and farmer dashboard
-
-**Technologies:** Next.js, React, TypeScript, FastAPI, Supabase, Gemini AI
-
-[View Repository](https://github.com/thupakula-karthik/AgriMitra)
+**Focus:** Next.js, React, TypeScript, FastAPI, Supabase and AI integration  
+[Repository](https://github.com/thupakula-karthik/AgriMitra) · [Live Portfolio](https://thupakulakarthik.netlify.app/)
 
 ### 🚌 Telangana Bus Tracker
+A Telangana-focused transport project for exploring bus routes, stops, nearby services and journey options using transport data.
 
-A Telangana-focused public transportation tracking and journey-planning platform.
+**Focus:** Next.js, TypeScript, Tailwind CSS, GTFS and route-planning logic  
+[Repository](https://github.com/thupakula-karthik/telangana-bus-tracker-v2)
 
-- Live bus information
-- Route and stop discovery
-- Nearby bus and stop search
-- Journey planning
+### 🚘 DriveGuard — Vehicle Safety & Telemetry
+An ESP32-based vehicle safety concept with a connected dashboard for monitoring vehicle-related telemetry.
 
-**Technologies:** Next.js, React, TypeScript, Tailwind CSS, GTFS
+**Focus:** ESP32, IoT, sensor data and web dashboard
 
-[View Repository](https://github.com/thupakula-karthik/telangana-bus-tracker)
+### 🧭 Smart Network Navigator
+An embedded project combining GPS and cellular communication for location-aware monitoring and connectivity.
+
+**Focus:** ESP32, NEO-M8N GPS, A7670C and connected monitoring
 
 ### ⚡ Smart Meter
+An IoT-based energy monitoring project using an ESP32 and energy measurement hardware.
 
-An IoT-based energy monitoring and control project using ESP32 and energy measurement hardware.
+**Focus:** ESP32, PZEM-004T, embedded programming and monitoring dashboard  
+[Repository](https://github.com/thupakula-karthik/Smart-Meter)
 
-**Technologies:** ESP32, Embedded C++, PZEM004T, GSM, JavaScript
+### 🌱 Smart Agriculture System
+An agriculture monitoring and automation project combining sensor-based monitoring, irrigation control and solar power.
 
-[View Repository](https://github.com/thupakula-karthik/Smart-Meter)
+**Focus:** IoT, sensors, automation and solar-powered operation  
+[Repository](https://github.com/thupakula-karthik/smart-agri-system)
 
 ### 🎓 Student Attendance & Risk Analysis
+A facial-recognition-based attendance and student monitoring project, with analysis features to support identifying attendance-related risk patterns.
 
-A facial-recognition-based attendance and student monitoring project.
-
-**Technologies:** Python, Flask, PostgreSQL, OpenCV, YuNet, SFace
-
-[View Repository](https://github.com/thupakula-karthik/student-attendance-facial-recognition)
-
-### 🌱 Smart Agri System
-
-An agriculture monitoring project combining environmental data, sensor telemetry, and irrigation control.
-
-**Technologies:** Python, Flask, SQLite, IoT
-
-[View Repository](https://github.com/thupakula-karthik/smart-agri-system)
+**Focus:** Python, Flask, PostgreSQL and computer vision  
+[Repository](https://github.com/thupakula-karthik/student-attendance-facial-recognition)
 
 ---
 
-## 🛠️ Technical Skills & Tools
+## 🛠️ Technologies I'm Learning & Using
 
-**Programming Languages**
-- C
-- Python
-- JavaScript
-- TypeScript
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,js,ts,html,css,react,nextjs,fastapi,flask,postgres,supabase,git,github&perline=8" alt="Technologies and tools">
+</p>
 
-**Software & Web Development**
-- HTML5, CSS3
-- React.js, Next.js
-- FastAPI, Flask
-- REST API Integration
+| Area | Tools and concepts |
+|---|---|
+| Programming | C, C++, Python, JavaScript, TypeScript |
+| Embedded & IoT | ESP32, Arduino, sensors, GPS and cellular modules |
+| Web development | HTML, CSS, React, Next.js |
+| Backend & APIs | FastAPI, Flask, REST API integration |
+| Databases | PostgreSQL, Supabase, SQLite |
+| Tools & platforms | Git, GitHub, Postman, Netlify, Vercel, Cloudflare |
 
-**Database & Backend**
-- Supabase
-- PostgreSQL
-- SQLite
-
-**IoT & Embedded Systems**
-- ESP32
-- Arduino
-- Sensor Interfacing
-- Embedded Systems
-- IoT-based Monitoring
-
-**Developer Tools**
-- Git and GitHub
-- Postman
-- Netlify
-- Vercel
-- Cloudflare
-
-*Continuously strengthening technical skills through hands-on development and projects.*
-
----
+*This section reflects technologies I have explored or used in projects; I'm continuing to strengthen my fundamentals through hands-on practice.*
 
 ## 🎯 Areas of Interest
 
-- Software Development
-- Full-Stack Web Development
-- Python Development
+- Embedded Systems and Firmware Development
 - Internet of Things (IoT)
-- Embedded Systems
-- EV and Battery Management Systems
+- Electronics and Microcontrollers
+- Electric Vehicles and Battery Management Systems
 - VLSI Technology
-- Applied AI
+- Smart Agriculture and Automation
+- Hardware–Software Integration
+
+## 🎓 Education & Training
+
+**B.Tech — Electronics and Communication Engineering**  
+KU College of Engineering & Technology, Kakatiya University | 2023–2027  
+CGPA: **8.22/10**
+
+**IoT & Embedded Hardware Training**  
+NIT Warangal — Centre of Excellence for Digital Manufacturing and Automation (CoE-DMA)
 
 ---
 
-## 🎓 Education
-
-**Bachelor of Technology – Electronics & Communication Engineering**
-
-Kakatiya University | 2023–2027
-
-**CGPA: 8.22/10**
-
----
-
-## 🌐 Connect With Me
+## 📊 GitHub Activity
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/karthikkucet/">LinkedIn</a> •
-  <a href="https://thupakulakarthik.netlify.app/">Portfolio Website</a> •
-  <a href="https://github.com/thupakula-karthik">GitHub</a>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=thupakula-karthik&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thupakula-karthik&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages">
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=thupakula-karthik&theme=tokyonight&hide_border=true" alt="GitHub contribution streak">
 </p>
 
 ---
 
+## 🤝 Let's Connect
+
 <p align="center">
-  <i>"Learn the fundamentals. Build real projects. Innovate for the future."</i>
+  <a href="https://www.linkedin.com/in/karthikkucet/"><img src="https://img.shields.io/badge/LinkedIn-Thupakula%20Karthik-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://thupakulakarthik.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-Explore-0891b2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="mailto:karthik.kucet@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
 <p align="center">
-  ⭐ Thanks for visiting my profile!
+  <i>Learning the fundamentals. Building practical projects. Connecting technology with real-world needs.</i>
 </p>
